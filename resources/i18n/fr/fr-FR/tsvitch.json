@@ -1,0 +1,221 @@
+{
+  "title": "IPTV Player",
+  "github": "https://github.com",
+  "github_release": "https://github.com",
+  "setting": {
+    "quit_hint": "Vous êtes sur le point de quitter l'application. Les paramètres prendront effet au prochain lancement",
+    "app": {
+      "tab": "Application",
+      "playback": {
+        "header": "Lecture",
+        "report": "Charger l'historique de lecture",
+        "player_bar": "Toujours afficher la barre de progression",
+        "low_quality": "Décodage basse qualité (réduit l'utilisation du CPU)",
+        "in_memory_cache": "Cache en mémoire",
+        "hwdec": "Décodage matériel",
+        "exit_fullscreen": "Quitter le plein écran à la fin de la lecture",
+        "play_strategy": "Stratégie de lecture",
+        "auto_play_next_part": "Lire automatiquement la partie suivante",
+        "auto_play_recommend": "Lire automatiquement les vidéos recommandées",
+        "auto_loop": "Répéter la vidéo en cours",
+        "auto_no": "Mettre en pause après la lecture",
+        "auto_hint": "« Lire automatiquement les vidéos recommandées » lancera automatiquement les vidéos recommandées après l'épisode.",
+        "sleep": "Arrêt programmé",
+        "video_codec": "Codec vidéo",
+        "audio_quality": "Qualité audio",
+        "video_format": "Format vidéo",
+        "player": "Lecteur",
+        "auto_next": "Lire automatiquement l'épisode suivant",
+        "next_at": "Afficher l'épisode suivant",
+        "next_at_end": "À la fin de l'épisode",
+        "next_at_30": "30 s avant la fin",
+        "next_at_60": "1 min avant la fin",
+        "next_at_120": "2 min avant la fin"
+      },
+      "image": {
+        "header": "Image",
+        "texture": "Nombre de caches de textures d'image",
+        "threads": "Nombre de fils de chargement d'images"
+      },
+      "network": {
+        "header": "Réseau",
+        "tls": "Vérification TLS",
+        "proxy": "Proxy",
+        "proxy_hint": "exemple : http://127.0.0.1:7890"
+      },
+      "ui": {
+        "header": "Interface",
+        "tv_osd": "Contrôle OSD style TV",
+        "window": "Fenêtre",
+        "bottom_bar": "Barre d'astuces inférieure"
+      },
+      "others": {
+        "header": "Autres",
+        "vibration": "Vibration de la manette",
+        "hide_bottom": "Masquer la barre d'astuces inférieure",
+        "show_bottom": "Afficher la barre d'astuces inférieure",
+        "hide_fps": "Masquer les FPS",
+        "show_fps": "Afficher les FPS",
+        "limited_fps": "Limite maximale d'images par seconde",
+        "limited_fps_vsync": "Synchronisation verticale",
+        "fullscreen": "Plein écran",
+        "always_on_top": "Toujours au premier plan",
+        "tv_search": "Page de recherche style TV",
+        "clear_history": "Effacer l'historique de recherche",
+        "theme": {
+          "header": "Thème (redémarrage requis)",
+          "1": "Automatique",
+          "2": "Clair",
+          "3": "Sombre"
+        },
+        "custom_theme": {
+          "header": "Disposition personnalisée (redémarrage requis)"
+        },
+        "scale": {
+          "header": "Échelle de l'interface (redémarrage requis)",
+          "544p": "544p",
+          "720p": "720p",
+          "900p": "900p",
+          "1080p": "1080p"
+        },
+        "language": {
+          "header": "Langue (redémarrage requis)",
+          "auto": "Langue de la console",
+          "chinese_s": "Chinois simplifié",
+          "chinese_t": "Chinois traditionnel",
+          "english": "Anglais",
+          "french": "Français",
+          "japanese": "Japonais",
+          "ryukyuan": "Ryukyu",
+          "italiano": "Italien",
+          "korean": "Coréen",
+          "portuguese_br": "Portugais brésilien"
+        },
+        "opencc": "Convertir automatiquement le chinois simplifié (redémarrage requis)",
+        "keymap": {
+          "header": "Style des touches",
+          "xbox": "Xbox",
+          "ps": "PlayStation",
+          "keyboard": "Clavier",
+          "swap": "Inverser les boutons"
+        },
+        "always_on_top_hint": "Garder la fenêtre au-dessus des autres fenêtres"
+      }
+    },
+    "tools": {
+      "tab": "Outils",
+      "m3u8": {
+        "header": "Liste de lecture M3U8",
+        "input": "Liste de lecture personnalisée",
+        "timeout": "Délai d'expiration du téléchargement (secondes)",
+        "hint": "http://exemple.com"
+      },
+      "proxy": {
+        "header": "Paramètres du proxy",
+        "input": "Serveur proxy",
+        "hint": "http://127.0.0.1:8080 ou socks5://127.0.0.1:1080"
+      },
+      "tutorial": {
+        "header": "Guide",
+        "intro": "Présentation du logiciel (vidéo en ligne ; chinois)",
+        "wiki": "Accéder à notre wiki pour plus d'informations",
+        "open": "Comment installer l'icône sur le bureau",
+        "error": "Si vous rencontrez un bug",
+        "hot_key": "Raccourcis",
+        "font": "Définir une police personnalisée"
+      },
+      "test": {
+        "header": "Diagnostics",
+        "net": "Diagnostic réseau",
+        "proxy": "Tester le proxy",
+        "proxy_none": "Aucun proxy configuré",
+        "proxy_testing": "Test du proxy en cours",
+        "proxy_success": "✓ Le proxy fonctionne correctement",
+        "proxy_failed": "✗ Échec du proxy - Code",
+        "proxy_error": "✗ Erreur de test du proxy",
+        "vibration": "Test de vibration"
+      },
+      "others": {
+        "header": "Autres",
+        "dlna": "Rendu DLNA",
+        "dlna_waiting": "En attente de diffusion DLNA...",
+        "dlna_quit": "Quitter la diffusion DLNA ?",
+        "up2date": "L'application est à jour",
+        "checking_update": "Recherche de mises à jour...",
+        "release": "Rechercher des mises à jour",
+        "config": "Ouvrir le dossier de configuration",
+        "config_dir": "Afficher le dossier de configuration"
+      }
+    },
+    "about": {
+      "tab": "À propos",
+      "brief_header": "Présentation",
+      "repository": "Dépôt",
+      "brief": "Lecteur IPTV pour Nintendo Switch : TV en direct, films et séries (Xtream Codes et listes M3U8).",
+      "repo_header": "Dépôt",
+      "author_header": "Note de l'auteur",
+      "author": "Comme il est agréable de regarder la télé aux toilettes",
+      "contrib_header": "Contribution et parrainage",
+      "contrib_text": "IPTV Player est open source (GPL-3.0). Les signalements de bugs et suggestions sont les bienvenus sur GitHub : https://github.com",
+      "contributors_header": "Contributeurs",
+      "sponsors_header": "Sponsors",
+      "sponsor_qr": "Devenir sponsor",
+      "developer_header": "Développeur",
+      "credits_header": "Basé sur",
+      "credits": "TsVitch par giovannimirulla, support films/séries Xtream par ratk, wiliwili par xfangfang et la bibliothèque graphique borealis.",
+      "license_header": "Licence",
+      "license": "GPL-3.0 : logiciel libre, fourni sans aucune garantie. Code source : https://github.com",
+      "data_header": "Données",
+      "data": "Données des films et séries de l'onglet Découvrir : TMDB (themoviedb.org), lauréats : Wikidata. Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB."
+    },
+    "opensource": {
+      "tab": "Open source"
+    },
+    "tutorial": {
+      "error_q1": "Impossible d'accéder au réseau",
+      "error_a1": "1. Assurez-vous qu'Atmosphère et le firmware système sont à jour\n2. Vérifiez que l'heure du système est correcte\n3. Restaurez les paramètres réseau par défaut (IP, DNS, etc.)",
+      "error_q2": "Fermeture aléatoire avec erreur",
+      "error_a2": "1. Utilisez une carte mémoire formatée en FAT32\n2. Assurez-vous qu'Atmosphère et le firmware système sont à jour\n3. Attendez que les développeurs corrigent le problème",
+      "font_q1": "Comment définir une police ou une icône personnalisée",
+      "font_a1": "1. Téléchargez la police ou l'icône souhaitée\n2. Renommez la police en : font.ttf ; renommez l'icône en : icon.ttf\n3. Placez les fichiers dans le dossier de configuration\n4. Redémarrez l'application",
+      "font_q2": "Questions fréquentes",
+      "font_a2": "1. IPTV Player donne la priorité aux polices personnalisées, avec les polices intégrées en secours\n2. « Paramètres - Outils - Autres » permet d'ouvrir rapidement le dossier de configuration\n3. Sous Linux, IPTV Player utilise xdg-open pour ouvrir le dossier. S'il ne s'ouvre pas, installez cet outil"
+    },
+    "hot_keys": {
+      "common_header": "Général",
+      "common_content": " /  Changer de page principale\n /  Changer de page secondaire",
+      "player_header": "Lecteur",
+      "player_content": " Augmenter la vitesse, double-cliquez sur  pour verrouiller\n +  Avance rapide\n Afficher/masquer l'OSD\n Afficher/masquer les danmaku"
+    },
+    "net": {
+      "test": {
+        "header": "Accès réseau",
+        "feed": "Requête de récupération de la liste"
+      },
+      "profile": {
+        "header": "Réseau",
+        "subtitle": "La restauration des paramètres réseau peut également résoudre certains problèmes",
+        "ip": "Adresse IP",
+        "dns": "Adresse DNS"
+      }
+    },
+    "iptv": {
+      "mode": "Mode IPTV",
+      "m3u8_timeout": "Délai d'expiration M3U8",
+      "server": "URL du serveur",
+      "username": "Nom d'utilisateur",
+      "password": "Mot de passe",
+      "account": "Infos du compte",
+      "tab": "IPTV",
+      "header": "Paramètres IPTV",
+      "server_hint": "Entrez l'adresse du serveur Xtream Codes",
+      "username_hint": "Entrez votre nom d'utilisateur",
+      "password_hint": "Entrez votre mot de passe",
+      "auto_refresh": "Actualiser les listes automatiquement",
+      "auto_refresh_daily": "Tous les jours",
+      "auto_refresh_weekly": "Toutes les semaines",
+      "auto_refresh_off": "Désactivé (bouton d'actualisation uniquement)",
+      "connection_test": "Test de connexion"
+    },
+    "imported": "Vos paramètres, favoris et historique ont été importés depuis TsVitch.",
+    "discover": {
