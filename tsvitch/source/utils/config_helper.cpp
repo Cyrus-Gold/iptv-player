@@ -96,7 +96,7 @@ std::unordered_map<SettingItem, ProgramOption> ProgramConfig::SETTING_MAP = {
      {"app_lang",
       {
           // English by default; only languages that have the app's own texts
-          brls::LOCALE_EN_US, "tr", brls::LOCALE_IT, brls::LOCALE_PT_BR,
+brls::LOCALE_EN_US, "tr", brls::LOCALE_IT, brls::LOCALE_PT_BR, "fr",
 #if defined(__SWITCH__) || defined(__PSV__) || defined(PS4)
           brls::LOCALE_AUTO,
 #endif
@@ -451,7 +451,7 @@ void ProgramConfig::load() {
 #endif
     brls::PanGestureRecognizer::panFactor = scrollSpeed * 0.01f;
 
-    std::set<std::string> i18nData{brls::LOCALE_AUTO, brls::LOCALE_EN_US, brls::LOCALE_IT, brls::LOCALE_PT_BR, "tr"};
+    std::set<std::string> i18nData{brls::LOCALE_AUTO, brls::LOCALE_EN_US, brls::LOCALE_IT, brls::LOCALE_PT_BR, "tr", "fr"};
     // English unless the user picked another language
     std::string langData = getSettingItem(SettingItem::APP_LANG, brls::LOCALE_EN_US);
 
