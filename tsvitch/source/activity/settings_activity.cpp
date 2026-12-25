@@ -462,7 +462,7 @@ void SettingsActivity::onContentAvailable() {
         "tsvitch/setting/app/others/language/header"_i18n,
         {
             // Each language in its own name, as in the order of the app_lang options
-            "English", "Türkçe", "Italiano", "Português (Brasil)",
+            "English", "Türkçe", "Italiano", "Português (Brasil)", "Français",
 #if defined(__SWITCH__) || defined(__PSV__) || defined(PS4)
             "tsvitch/setting/app/others/language/auto"_i18n,
 #endif
